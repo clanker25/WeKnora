@@ -1,0 +1,4 @@
+allowBuilds:
+  "@vue-office/pptx": true
+  esbuild: false
+  vue-demi: true
